@@ -2,6 +2,11 @@
 
 Park Commonbase is a web application that captures voice memos, images, and text notes from people at the park and visualizes them in a UMAP (Uniform Manifold Approximation and Projection) space. The application uses AI to process content and create meaningful connections between entries.
 
+<img width="3274" height="1428" alt="Screenshot 2026-01-14 19-15-55" src="https://github.com/user-attachments/assets/7661901a-b6b4-450d-a0eb-3ac9af23ca54" />
+
+
+[RENT BINGO](https://www.parkcommonbase.com/rent-bingo)
+
 ## Quick Deploy
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fyour-commonbase%2Fpark-commonbase&env=SB_URL,DATABASE_TABLE_NAME,OPENAI_API_KEY,API_KEY,NEXT_PUBLIC_API_KEY,ADMIN_USERNAME,ADMIN_PASSWORD,UPLOADTHING_TOKEN,UPLOADTHING_APP_NAME,NEXT_PUBLIC_GRAPH_DISPLAY_MODE&envDescription=Configure%20your%20database%20and%20API%20keys&envLink=https%3A%2F%2Fgithub.com%2Fyour-commonbase%2Fpark-commonbase%2Fblob%2Fmain%2FDEPLOYMENT.md&demo-title=Park%20Commonbase&demo-description=AI-powered%20knowledge%20management%20for%20communities)
